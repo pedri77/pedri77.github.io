@@ -1511,6 +1511,65 @@
     }
    ],
    "fecha": "2025-11-05"
+  },
+  {
+   "serie": "ciber",
+   "name": "Observatorio de IA y seguridad",
+   "img": "assets/screens/oss-observatorio-ia-seguridad.webp",
+   "desc": "Panel abierto con 421 recursos sobre IA en pruebas de seguridad (repos, modelos, datasets, artículos) y 402 resultados de 76 benchmarks, cada uno con su nivel de evidencia y su letra pequeña: con o sin pistas, cuántos intentos, quién publica la cifra. Incluye comparador de pruebas, nombres de modelo normalizados entre fuentes, mapeo a OWASP, ATLAS y NIST, y el estado del AI Act, NIS2, DORA y ENS contrastado con el DO y el BOE.",
+   "color": "var(--red)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "JavaScript",
+    "Datos abiertos",
+    "Benchmarks",
+    "OWASP",
+    "AI Act",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/study-offensive-security",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/study-offensive-security",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/study-offensive-security/"
+    }
+   ],
+   "fecha": "2026-12-12"
+  },
+  {
+   "serie": "ciber",
+   "name": "¿Puede una IA hackear?",
+   "img": "assets/screens/oss-observatorio-historia.webp",
+   "desc": "El observatorio contado en seis escenas con scroll: del 91 % en un examen tipo test al 12,5 % en retos profesionales, lo que cambian las pistas y los intentos, los 32 riesgos que casi nadie ha medido y las fechas que vienen. Cada escena sube un grado la paleta y lee las cifras en vivo de los catálogos del observatorio.",
+   "color": "var(--red)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "React",
+    "Lenis",
+    "Scrollytelling",
+    "Datos en vivo",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/observatorio-historia",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/observatorio-historia",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/observatorio-historia/"
+    }
+   ],
+   "fecha": "2026-12-12"
   }
  ]
 }
