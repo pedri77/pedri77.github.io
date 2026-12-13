@@ -30,7 +30,7 @@ SITIO = "https://pedri77.github.io/"
 DATOS = json.loads((RAIZ / "datos/proyectos.json").read_text(encoding="utf-8"))
 PROYECTOS, ABIERTAS = DATOS["proyectos"], DATOS["abiertas"]
 MESES = ["ene.", "feb.", "mar.", "abr.", "may.", "jun.", "jul.", "ago.", "sep.", "oct.", "nov.", "dic."]
-SERIES = [("todas", "Todas"), ("cultura", "Cultura y dominio público"), ("ciber", "Ciberseguridad"), ("ciencia", "Ciencia y datos"), ("ia", "IA")]
+SERIES = [("todas", "Todas"), ("cultura", "Cultura y dominio público"), ("ciber", "Ciberseguridad"), ("ciencia", "Ciencia"), ("datos", "Datos"), ("ia", "IA")]
 
 GH_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-gh"/></svg>'
 LINK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-link"/></svg>'
