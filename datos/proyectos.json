@@ -98,24 +98,18 @@
   {
    "name": "CiberContratación",
    "img": "assets/screens/cibercontratacion.webp",
-   "desc": "Inteligencia de ciberseguridad en la contratación pública española: 6.008+ licitaciones, 121 organismos, scoring y threat actors.",
+   "desc": "Inteligencia de ciberseguridad en la contratación pública española: licitaciones, organismos y scoring. En pausa mientras se rehace como web pública y gratuita con datos abiertos.",
    "color": "var(--lime)",
-   "status": "live",
-   "statusLabel": "En producción",
+   "status": "paused",
+   "statusLabel": "En pausa",
    "tags": [
     "Licitaciones",
     "Scoring",
     "Inteligencia de amenazas",
     "Sector público"
    ],
-   "url": "cibercontratacion.com",
-   "links": [
-    {
-     "label": "Web",
-     "url": "https://cibercontratacion.com"
-    }
-   ],
-   "featured": true
+   "featured": true,
+   "links": []
   },
   {
    "name": "AI Radar",
@@ -143,40 +137,28 @@
    "img": "assets/screens/st4rtup.webp",
    "desc": "CRM de ventas para startups: pipeline, clientes y seguimiento comercial en un solo sitio.",
    "color": "var(--green)",
-   "status": "live",
-   "statusLabel": "En producción",
+   "status": "paused",
+   "statusLabel": "En pausa",
    "tags": [
     "CRM",
     "Ventas",
     "Startups"
    ],
-   "url": "st4rtup.com",
-   "links": [
-    {
-     "label": "Web",
-     "url": "https://st4rtup.com"
-    }
-   ]
+   "links": []
   },
   {
    "name": "Autonomous Design",
    "img": "assets/screens/autonomousdesign.webp",
    "desc": "Estudio de producto digital con IA: describes el proyecto y en 48 horas recibes una propuesta con precio, plan de sprints, riesgos y contrato. MVP, plataformas y automatización con agentes de IA, con infraestructura en la UE.",
    "color": "var(--blue)",
-   "status": "live",
-   "statusLabel": "En producción",
+   "status": "paused",
+   "statusLabel": "En pausa",
    "tags": [
     "Producto digital",
     "IA",
     "Diseño"
    ],
-   "url": "autonomousdesing.com",
-   "links": [
-    {
-     "label": "Web",
-     "url": "https://autonomousdesing.com"
-    }
-   ]
+   "links": []
   },
   {
    "name": "Platform Cibersecurity",
@@ -205,20 +187,14 @@
    "img": "assets/screens/empresaautomatizada.webp",
    "desc": "Automatización con IA a medida para empresas: diagnóstico gratuito, implementación en 1-2 semanas y soporte continuo. Sin permanencia.",
    "color": "var(--amber)",
-   "status": "live",
-   "statusLabel": "En producción",
+   "status": "paused",
+   "statusLabel": "En pausa",
    "tags": [
     "Automatización",
     "IA aplicada",
     "Consultoría"
    ],
-   "url": "empresaautomatizada.es",
-   "links": [
-    {
-     "label": "Web",
-     "url": "https://empresaautomatizada.es"
-    }
-   ]
+   "links": []
   },
   {
    "name": "Cibercuriosos",
