@@ -423,7 +423,7 @@
    "fecha": "2026-11-19"
   },
   {
-   "serie": "ciencia",
+   "serie": "datos",
    "featured": true,
    "wide": true,
    "name": "Uno de cada dos sigue en casa",
@@ -1570,6 +1570,263 @@
     }
    ],
    "fecha": "2026-12-12"
+  },
+  {
+   "serie": "datos",
+   "name": "Todas las bodegas de España",
+   "img": "assets/screens/oss-bodegas-espana.webp",
+   "desc": "Zonas vinícolas, variedades, bodegas y vinos de España en un mapa que se explora por comunidad, con buscador por zona, uva, bodega o vino. Parte del registro oficial del MAPA y cada ficha enseña su fuente.",
+   "color": "var(--cyan)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "Astro",
+    "Python",
+    "Mapas",
+    "Datos abiertos",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/bodegas-espana",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/bodegas-espana",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/bodegas-espana/"
+    }
+   ],
+   "fecha": "2026-12-08"
+  },
+  {
+   "serie": "datos",
+   "name": "España: Memoria Viva",
+   "img": "assets/screens/oss-memoria-viva.webp",
+   "desc": "Atlas y archivo documental de la Segunda República y la Guerra Civil (1931-1939): mapa provincial de 1930, cronología, capas electorales de 1931, 1933 y 1936 y 172 fichas documentales. Cada afirmación enlaza al documento que la sostiene, con su grado de certeza.",
+   "color": "var(--cyan)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "Astro",
+    "MapLibre",
+    "Python",
+    "Historia",
+    "Datos abiertos",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/memoria-viva",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/memoria-viva",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/memoria-viva/"
+    }
+   ],
+   "fecha": "2026-11-14"
+  },
+  {
+   "serie": "datos",
+   "name": "Radar del BOE",
+   "img": "assets/screens/oss-boe-radar.webp",
+   "desc": "Los 75.405 documentos que publicó el BOE en 2025, descargados de su API de datos abiertos, desglosados y con buscador. Lo primero que se aprende: solo el 4,9 % son normas que cambian algo.",
+   "color": "var(--cyan)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "Python",
+    "API del BOE",
+    "Datos abiertos",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/boe-radar",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/boe-radar",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/boe-radar/"
+    }
+   ],
+   "fecha": "2026-10-01"
+  },
+  {
+   "serie": "datos",
+   "name": "Cuánto tarda la justicia",
+   "img": "assets/screens/oss-cuanto-tarda.webp",
+   "desc": "Veinticinco años de estadística judicial del CGPJ: 4,67 millones de asuntos en trámite al cerrar 2025, un 130 % más que en 2001. Congestión, pendencia y litigiosidad por comunidad y provincia, sin inventar la duración que las series no publican.",
+   "color": "var(--cyan)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "Python",
+    "CGPJ",
+    "Datos abiertos",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/cuanto-tarda",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/cuanto-tarda",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/cuanto-tarda/"
+    }
+   ],
+   "fecha": "2026-10-01"
+  },
+  {
+   "serie": "datos",
+   "name": "En espera",
+   "img": "assets/screens/oss-espera-sanidad.webp",
+   "desc": "Las listas de espera quirúrgicas del Sistema Nacional de Salud en ocho semestres de datos del Ministerio de Sanidad: 853.740 pacientes y 122 días de media a finales de 2025, por comunidad y especialidad, sin ranking porque cada comunidad mide distinto.",
+   "color": "var(--cyan)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "Python",
+    "Sanidad",
+    "Datos abiertos",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/espera-sanidad",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/espera-sanidad",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/espera-sanidad/"
+    }
+   ],
+   "fecha": "2026-10-01"
+  },
+  {
+   "serie": "datos",
+   "name": "¿Quién paga el deporte?",
+   "img": "assets/screens/oss-quien-paga-el-deporte.webp",
+   "desc": "614,9 millones en subvenciones públicas a 17.581 entidades deportivas en 2025, según la Base de Datos Nacional de Subvenciones: quién las da, quién las cobra, qué deporte se lleva más y cuánto es fútbol.",
+   "color": "var(--cyan)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "Python",
+    "BDNS",
+    "Datos abiertos",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/quien-paga-el-deporte",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/quien-paga-el-deporte",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/quien-paga-el-deporte/"
+    }
+   ],
+   "fecha": "2026-10-01"
+  },
+  {
+   "serie": "datos",
+   "name": "¿Cuántos goles metió Pelé?",
+   "img": "assets/screens/oss-maximos-goleadores.webp",
+   "desc": "Nueve cifras publicadas para Pelé, de 747 a 1.283 goles, y cuatro para Bican. No es un ranking: es la reconciliación de lo que cuenta cada fuente, con su regla citada, y eres tú quien elige qué partidos cuentan.",
+   "color": "var(--cyan)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "JavaScript",
+    "Auditoría de datos",
+    "Fútbol",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/maximos-goleadores",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/maximos-goleadores",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/maximos-goleadores/"
+    }
+   ],
+   "fecha": "2026-10-02"
+  },
+  {
+   "serie": "datos",
+   "name": "¿Dónde pondrías tu nave?",
+   "img": "assets/screens/oss-donde-la-nave.webp",
+   "desc": "Los 23 polígonos industriales y comerciales de Arganda del Rey, 545 hectáreas medidas desde OpenStreetMap: superficie y distancia a la A-3, la R-3, la N-IIIa y el centro. Tú eliges qué pesa más y el ranking se rehace con la fórmula a la vista.",
+   "color": "var(--cyan)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "Python",
+    "OpenStreetMap",
+    "Datos abiertos",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/donde-la-nave",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/donde-la-nave",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/donde-la-nave/"
+    }
+   ],
+   "fecha": "2026-10-01"
+  },
+  {
+   "serie": "ciber",
+   "name": "Security Manager Control",
+   "img": "assets/screens/oss-smc-cinematica.webp",
+   "desc": "Herramienta de código abierto para el Security Manager y el CISO, en local: marcos aplicables, evaluación con evidencias, cruce de NIS2, ENS e ISO 27001, brechas priorizadas, 19 verticales, vulnerabilidades por protocolo y madurez MITRE. Con landing cinemática de sala de control.",
+   "color": "var(--red)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "Python",
+    "React",
+    "NIS2",
+    "ENS",
+    "ISO 27001",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/security-manager-control",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/security-manager-control",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/smc-cinematica/"
+    }
+   ],
+   "fecha": "2026-11-03"
   }
  ]
 }
