@@ -1837,6 +1837,34 @@
     }
    ],
    "fecha": "2026-11-03"
+  },
+  {
+   "serie": "ia",
+   "name": "IAcedemy en una web",
+   "img": "assets/screens/oss-iacedemy-presentacion.webp",
+   "desc": "La oferta de IAcedemy contada con scroll cinematográfico: un aula que se enciende, más de seiscientos módulos por líneas con sus mascotas, el método en cinco fases, para quién es (profesionales, profesores y empresas) y las tres formas de empezar.",
+   "color": "var(--red)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "React",
+    "Lenis",
+    "Scroll cinematográfico",
+    "Construido con IA"
+   ],
+   "url": "github.com/pedri77/iacedemy-presentacion",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/iacedemy-presentacion",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/iacedemy-presentacion/"
+    }
+   ],
+   "fecha": "2026-12-13"
   }
  ]
 }
