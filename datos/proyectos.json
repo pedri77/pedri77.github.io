@@ -98,18 +98,29 @@
   {
    "name": "CiberContratación",
    "img": "assets/screens/cibercontratacion.webp",
-   "desc": "Inteligencia de ciberseguridad en la contratación pública española: licitaciones, organismos y scoring. En pausa mientras se rehace como web pública y gratuita con datos abiertos.",
+   "desc": "Licitaciones de ciberseguridad del sector público español con datos abiertos de TED y PLACSP: 1.087 contratos desde 2024, organismos, adjudicatarios e importes. Web estática y gratuita que se actualiza sola cada semana.",
    "color": "var(--lime)",
-   "status": "paused",
-   "statusLabel": "En pausa",
+   "status": "live",
+   "statusLabel": "Pública",
    "tags": [
     "Licitaciones",
-    "Scoring",
-    "Inteligencia de amenazas",
-    "Sector público"
+    "Datos abiertos",
+    "Sector público",
+    "Python"
    ],
    "featured": true,
-   "links": []
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/cibercontratacion-abierta",
+     "icon": "gh"
+    },
+    {
+     "label": "Web",
+     "url": "https://pedri77.github.io/cibercontratacion-abierta/"
+    }
+   ],
+   "url": "github.com/pedri77/cibercontratacion-abierta"
   },
   {
    "name": "AI Radar",
