@@ -146,7 +146,7 @@
   {
    "name": "st4rtup.com",
    "img": "assets/screens/st4rtup.webp",
-   "desc": "CRM de ventas para startups: pipeline, clientes y seguimiento comercial en un solo sitio.",
+   "desc": "CRM de ventas y marketing para startups: leads, pipeline, seguimiento comercial, email y 23 automatizaciones en una sola aplicación web.",
    "color": "var(--green)",
    "status": "paused",
    "statusLabel": "En pausa",
@@ -155,7 +155,18 @@
     "Ventas",
     "Startups"
    ],
-   "links": []
+   "links": [
+    {
+     "label": "Caso",
+     "url": "https://pedri77.github.io/st4rtup-caso/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/st4rtup",
+     "icon": "gh"
+    }
+   ],
+   "url": "pedri77.github.io/st4rtup-caso"
   },
   {
    "name": "Autonomous Design",
