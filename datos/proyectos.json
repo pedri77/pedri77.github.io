@@ -160,7 +160,7 @@
   {
    "name": "Autonomous Design",
    "img": "assets/screens/autonomousdesign.webp",
-   "desc": "Estudio de producto digital con IA: describes el proyecto y en 48 horas recibes una propuesta con precio, plan de sprints, riesgos y contrato. MVP, plataformas y automatización con agentes de IA, con infraestructura en la UE.",
+   "desc": "SaaS de presupuestos para proyectos digitales: intake guiado, motor de reglas para el precio y Claude para el brief y la propuesta. Cada número con su razón trazable.",
    "color": "var(--blue)",
    "status": "paused",
    "statusLabel": "En pausa",
@@ -169,7 +169,13 @@
     "IA",
     "Diseño"
    ],
-   "links": []
+   "links": [
+    {
+     "label": "Caso",
+     "url": "https://pedri77.github.io/autonomous-design-caso/"
+    }
+   ],
+   "url": "pedri77.github.io/autonomous-design-caso"
   },
   {
    "name": "Platform Cibersecurity",
@@ -196,7 +202,7 @@
   {
    "name": "Empresa Automatizada",
    "img": "assets/screens/empresaautomatizada.webp",
-   "desc": "Automatización con IA a medida para empresas: diagnóstico gratuito, implementación en 1-2 semanas y soporte continuo. Sin permanencia.",
+   "desc": "Automatización con IA para empresas: agentes organizados por departamentos y un centro de control donde una persona aprueba lo que importa.",
    "color": "var(--amber)",
    "status": "paused",
    "statusLabel": "En pausa",
@@ -205,7 +211,13 @@
     "IA aplicada",
     "Consultoría"
    ],
-   "links": []
+   "links": [
+    {
+     "label": "Caso",
+     "url": "https://pedri77.github.io/empresa-automatizada-caso/"
+    }
+   ],
+   "url": "pedri77.github.io/empresa-automatizada-caso"
   },
   {
    "name": "Cibercuriosos",
