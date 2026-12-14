@@ -211,6 +211,37 @@
    ]
   },
   {
+   "name": "MAIOS",
+   "img": "assets/screens/maios.webp",
+   "desc": "Sistema operativo municipal de IA para un ayuntamiento: agentes gobernados sobre los sistemas oficiales, modelos locales, aprobación humana por competencia y evidencia auditable. Diseñado para ENS. Sin acceso público.",
+   "color": "var(--cyan)",
+   "status": "dev",
+   "statusLabel": "En diseño · privado",
+   "tags": [
+    "vLLM",
+    "Router T0-T4",
+    "Temporal",
+    "OPA",
+    "ENS"
+   ],
+   "links": []
+  },
+  {
+   "name": "Manual Intelligence",
+   "img": "assets/screens/manualintelligence.webp",
+   "desc": "Consulta de manuales técnicos de aplicaciones de gestión municipal: búsqueda por módulo, imágenes de los manuales y acceso con Directorio Activo en un servidor interno. Contiene documentación de una empresa privada: sin acceso público.",
+   "color": "var(--blue)",
+   "status": "beta",
+   "statusLabel": "Piloto interno · privado",
+   "tags": [
+    "Búsqueda",
+    "Directorio Activo",
+    "Ubuntu",
+    "IA local"
+   ],
+   "links": []
+  },
+  {
    "name": "Empresa Automatizada",
    "img": "assets/screens/empresaautomatizada.webp",
    "desc": "Automatización con IA para empresas: agentes organizados por departamentos y un centro de control donde una persona aprueba lo que importa.",
