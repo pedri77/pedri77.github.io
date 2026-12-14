@@ -224,7 +224,12 @@
     "OPA",
     "ENS"
    ],
-   "links": []
+   "links": [
+    {
+     "label": "Caso",
+     "url": "https://pedri77.github.io/maios-caso/"
+    }
+   ]
   },
   {
    "name": "Manual Intelligence",
@@ -239,7 +244,12 @@
     "Ubuntu",
     "IA local"
    ],
-   "links": []
+   "links": [
+    {
+     "label": "Caso",
+     "url": "https://pedri77.github.io/manual-intelligence-caso/"
+    }
+   ]
   },
   {
    "name": "Empresa Automatizada",
