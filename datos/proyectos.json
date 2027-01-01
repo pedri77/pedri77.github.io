@@ -318,7 +318,7 @@
    "wide": true,
    "name": "Del disquete al plano de control",
    "img": "assets/screens/oss-evolucion-malware.webp",
-   "desc": "La evolución del malware de 1971 a 2026 en scroll cinematográfico: un parásito electrónico da paso a un disquete 3½ dibujado como plano de taller y nueve épocas desfilan en carrete, cada una con su ficha completa (vía de entrada, qué lo multiplicó, señales, contención e hitos con su fuente primaria). Con una guía para leer casos sin caer en titulares, los tres frentes de la IA ofensiva con el grado de prueba visible de cada caso, y un mapa defensivo con 23 fichas en PDF basadas en MITRE ATT&CK, D3FEND y ATLAS, cada una con su guía de investigación para EDR/XDR. Incluye tres estudios completos para leer en la propia web: la historia del malware, la IA ofensiva y los gusanos basados en IA.",
+   "desc": "La evolución del malware de 1971 a 2026 en scroll cinematográfico: un parásito electrónico da paso a un disquete 3½ dibujado como plano de taller y nueve épocas desfilan en carrete, cada una con su ficha completa (vía de entrada, qué lo multiplicó, señales, contención e hitos con su fuente primaria). Con una guía para leer casos sin caer en titulares, los tres frentes de la IA ofensiva con el grado de prueba visible de cada caso, y un mapa defensivo con 23 fichas en PDF basadas en MITRE ATT&CK, D3FEND y ATLAS, cada una con su guía de investigación para EDR/XDR. Suma un año de correos trampa, con doce campañas reales y su fuente, y la anatomía de una cabecera: tres correos ficticios para analizar línea a línea. Incluye tres estudios completos para leer en la propia web: la historia del malware, la IA ofensiva y los gusanos basados en IA.",
    "color": "var(--red)",
    "status": "live",
    "statusLabel": "Pública",
@@ -341,7 +341,7 @@
      "url": "https://pedri77.github.io/evolucion-malware/"
     }
    ],
-   "fecha": "2027-01-01"
+   "fecha": "2027-01-02"
   },
   {
    "serie": "ia",
