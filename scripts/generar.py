@@ -180,7 +180,8 @@ def main() -> None:
     assert n == 1, "falta la línea var ESTADO en index.html"
     f.write_text(t, encoding="utf-8")
 
-    urls = [SITIO] + sorted({u for u in (demo(p) for p in ABIERTAS) if u})
+    # «paginas»: direcciones interiores de una web que también deben ir en el mapa del sitio.
+    urls = [SITIO] + sorted({u for u in (demo(p) for p in ABIERTAS) if u} | {u for p in ABIERTAS for u in p.get("paginas", [])})
     hoy = date.today().isoformat()
     filas = "\n".join(f"  <url><loc>{html.escape(u)}</loc><lastmod>{hoy}</lastmod></url>" for u in urls)
     (RAIZ / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{filas}\n</urlset>\n', encoding="utf-8")
