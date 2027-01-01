@@ -314,6 +314,36 @@
  ],
  "abiertas": [
   {
+   "serie": "ciber",
+   "wide": true,
+   "name": "Del disquete al plano de control",
+   "img": "assets/screens/oss-evolucion-malware.webp",
+   "desc": "La evolución del malware de 1971 a 2026 en scroll cinematográfico: un disquete 3½ se dibuja trazo a trazo como plano de taller y nueve épocas desfilan en carrete, cada una con su ficha completa (vía de entrada, qué lo multiplicó, señales, contención e hitos con su fuente primaria). Con una guía para leer casos sin caer en titulares, los tres frentes de la IA ofensiva con el grado de prueba visible de cada caso, y un dial que recorre 19 hitos documentados. Basada en los dos estudios del repositorio pedri77-estudios-malware.",
+   "color": "var(--red)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "React",
+    "Scroll cinematográfico",
+    "Historia del malware",
+    "ATT&CK",
+    "Fuentes primarias"
+   ],
+   "url": "github.com/pedri77/pedri77-estudios-malware",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pedri77/pedri77-estudios-malware",
+     "icon": "gh"
+    },
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/evolucion-malware/"
+    }
+   ],
+   "fecha": "2027-01-01"
+  },
+  {
    "serie": "ia",
    "featured": true,
    "wide": true,
