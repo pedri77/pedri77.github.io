@@ -210,6 +210,44 @@
    ]
   },
   {
+   "name": "AI Exam Coach",
+   "img": "assets/screens/examcoach.webp",
+   "desc": "Tutor para ESO y Bachillerato que trabaja con los apuntes del propio alumno: repaso espaciado, tutor de voz que cita la página, redacciones con rúbrica y un plan para cada examen. En pruebas con un grupo pequeño.",
+   "color": "var(--purple)",
+   "status": "beta",
+   "statusLabel": "Beta · por invitación",
+   "tags": [
+    "Next.js",
+    "FastAPI",
+    "Workers AI",
+    "D1 / R2",
+    "FSRS"
+   ],
+   "url": "ai-exam-coach.pages.dev",
+   "links": [
+    {
+     "label": "Web",
+     "url": "https://ai-exam-coach.pages.dev"
+    }
+   ]
+  },
+  {
+   "name": "Imagina",
+   "img": "assets/screens/imagina.webp",
+   "desc": "Plataforma de talleres para alumnado de altas capacidades de Infantil y Primaria: 117 actividades de una hora en siete líneas, con guía docente, materiales y rúbrica, y gestión de grupos para el centro. Entregada a un colegio público. Trata datos de menores: sin enlace público.",
+   "color": "var(--amber)",
+   "status": "live",
+   "statusLabel": "Entregada · privada",
+   "tags": [
+    "Astro",
+    "CF Workers",
+    "D1 / R2",
+    "Blockly",
+    "Access"
+   ],
+   "links": []
+  },
+  {
    "name": "MAIOS",
    "img": "assets/screens/maios.webp",
    "desc": "Sistema operativo municipal de IA para un ayuntamiento: agentes gobernados sobre los sistemas oficiales, modelos locales, aprobación humana por competencia y evidencia auditable. Diseñado para ENS. Sin acceso público.",
