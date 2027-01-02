@@ -382,6 +382,30 @@
    "fecha": "2027-01-02"
   },
   {
+   "serie": "ciber",
+   "name": "Correo trampa: anatomía de un ataque",
+   "img": "assets/screens/oss-anatomia-ataque.webp",
+   "desc": "Un correo trampa en 3D que se abre pieza a pieza: el remitente, la prisa, el enlace y el adjunto, con lo que esconde cada uno. Por detrás enseña la cabecera, con SPF, DKIM y DMARC en «pass». Termina con qué hacer, tres campañas reales con su fuente y los pasos si ya has pulsado.",
+   "color": "var(--amber)",
+   "status": "live",
+   "statusLabel": "Pública",
+   "tags": [
+    "Three.js",
+    "WebGL",
+    "Phishing",
+    "Concienciación",
+    "Construido con IA"
+   ],
+   "url": "pedri77.github.io/anatomia-ataque",
+   "links": [
+    {
+     "label": "Demo",
+     "url": "https://pedri77.github.io/anatomia-ataque/"
+    }
+   ],
+   "fecha": "2027-01-02"
+  },
+  {
    "serie": "ia",
    "featured": true,
    "wide": true,

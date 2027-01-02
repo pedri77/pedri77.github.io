@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anatomía de un ataque: un correo trampa por dentro</title>
+<link rel="canonical" href="https://pedri77.github.io/anatomia-ataque/">
+<meta property="og:title" content="Este correo tiene cuatro trampas. ¿Las ves?">
+<meta property="og:description" content="Un correo trampa en tres dimensiones. Levanta cada pieza y mira lo que esconde.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pedri77.github.io/anatomia-ataque/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://pedri77.github.io/anatomia-ataque/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Correo ficticio de una compañía de la luz que amenaza con cortar el suministro hoy, sobre fondo amarillo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Un correo trampa en tres dimensiones. Levanta cada pieza, mira lo que esconde y aprende a comprobarlo.">
+<meta name="theme-color" content="#ffc61a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffc61a' d='M0 0h32v32H0z'/%3E%3Cpath fill='none' stroke='%2314141a' stroke-width='3' d='M5 8h22v16H5zl11 9 11-9'/%3E%3C/svg%3E">
+<link rel="preload" href="./fonts/sg-800.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-BLJO38SM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Jztt3-z0.css">
+</head>
+<body>
+<a class="saltar" href="#hacer">Saltar a qué hacer</a>
+<main>
+  <section class="historia" id="historia" aria-label="Un correo trampa, pieza a pieza">
+    <div class="escena" id="escena">
+      <img class="foto" src="./img/correo.webp" alt="" width="1600" height="2000">
+      <canvas id="lienzo" role="img" aria-label="Un correo ficticio de la compañía Luz Norte. Avisa de un corte de luz hoy, tiene un botón para pagar y un archivo adjunto. Cada pieza se levanta y enseña lo que esconde."></canvas>
+      <div class="velo" aria-hidden="true"></div>
+      <div class="etiquetas" id="etiquetas" aria-hidden="true"></div>
+
+      <div class="paso" data-desde="-1" data-hasta="0.07">
+        <h1>Este correo tiene cuatro trampas. <em>¿Las ves?</em></h1>
+        <p>Míralo con calma antes de bajar. Después levantaremos cada pieza para ver qué hay debajo.</p>
+        <div class="acciones">
+          <a class="boton" href="#hacer">Ir a qué hacer</a>
+          <button class="boton hueco" id="girar" type="button" aria-pressed="false">Ver por detrás</button>
+        </div>
+      </div>
+      <div class="paso" data-desde="0.14" data-hasta="0.22">
+        <h2>El nombre lo escribe quien envía</h2>
+        <p>«Luz Norte Facturas» es texto libre. Lo que cuenta es la dirección: <strong>luznorte-clientes.example</strong> solo se parece a la de tu compañía, que es luznorte.example.</p>
+      </div>
+      <div class="paso" data-desde="0.28" data-hasta="0.36">
+        <h2>La prisa también es una trampa</h2>
+        <p>Un plazo de unas horas y una amenaza. El mensaje quiere que pulses antes de llamar a tu compañía o de mirar tus recibos.</p>
+      </div>
+      <div class="paso" data-desde="0.42" data-hasta="0.5">
+        <h2>El botón no dice adónde va</h2>
+        <p>Pone «Pagar ahora», pero abre una copia de la web. Lo que escribas ahí, contraseña o tarjeta, le llega a quien ataca.</p>
+      </div>
+      <div class="paso" data-desde="0.56" data-hasta="0.64">
+        <h2>Una factura no se instala</h2>
+        <p>Dentro del archivo comprimido hay un programa. Desconfía si un documento termina en .exe, .msi o .js, o si te pide «actualizar» algo.</p>
+      </div>
+      <div class="paso" data-desde="0.73" data-hasta="0.82">
+        <h2>Cada pieza tiene su trabajo</h2>
+        <p>Cambia la excusa: la luz, Hacienda, una multa. Las piezas se repiten.</p>
+      </div>
+      <div class="paso" data-desde="0.92" data-hasta="2">
+        <h2>Por detrás, todo sale en verde</h2>
+        <p>SPF, DKIM y DMARC, las comprobaciones del remitente, dicen «pass». Y es cierto: el correo sale de luznorte-clientes.example. Pero ese dominio no es de tu compañía.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque claro" id="hacer">
+    <h2>Qué hacer con un correo así</h2>
+    <div class="consejos">
+      <div><h3>Entra por tu cuenta</h3><p>Si el aviso es de Hacienda, la DGT, el banco o la luz, escribe tú la dirección o usa la aplicación. No uses el enlace del correo.</p></div>
+      <div><h3>Mira la dirección, no el nombre</h3><p>Compara el dominio con el que figura en tu contrato o en facturas anteriores.</p></div>
+      <div><h3>Un remitente válido no basta</h3><p>Hay correos trampa que salen de cuentas reales robadas. Confirma cualquier pago por teléfono, con un número que ya tuvieras.</p></div>
+      <div><h3>No abras el adjunto para comprobarlo</h3><p>Si dudas, pregunta a quien lleva la informática. En casa, entra en la web de la compañía y busca allí la factura.</p></div>
+    </div>
+  </section>
+
+  <section class="bloque claro">
+    <h2>Ha pasado de verdad</h2>
+    <p class="entrada">Luz Norte no existe. Estas tres campañas, sí.</p>
+    <ul class="casos">
+      <li><p>Octubre de 2025</p><div><h3>La factura de la luz</h3><p>Suplantaba a Endesa. El archivo .zip contenía un instalador con Ousaban, un troyano bancario.</p></div><a href="https://www.incibe.es/ciudadania/avisos/suplantan-endesa-con-el-objetivo-de-instalar-un-malware-en-tu-dispositivo">Aviso de INCIBE</a></li>
+      <li><p>Febrero de 2026</p><div><h3>La notificación de Hacienda</h3><p>Llevaba a una copia de la web de notificaciones y, tras robar los datos, te dejaba en la auténtica.</p></div><a href="https://www.incibe.es/ciudadania/avisos/notificaciones-falsas-que-suplantan-la-agencia-tributaria-aeat-y-la-direccion">Aviso de INCIBE</a></li>
+      <li><p>Septiembre de 2026</p><div><h3>La orden de compra, o tu nómina</h3><p>En español y en unas nueve horas, a más de 56.000 personas. Superó las comprobaciones técnicas del remitente y acababa en un programa que roba credenciales.</p></div><a href="https://www.microsoft.com/en-us/security/blog/2026/11/05/email-threat-landscape-q3-2026-trends-and-insights/">Informe de Microsoft, en inglés</a></li>
+    </ul>
+  </section>
+
+  <section class="bloque urgente">
+    <h2>Si ya has pulsado</h2>
+    <ol>
+      <li>Si diste la tarjeta, llama a tu banco con el número que aparece en ella.</li>
+      <li>Si escribiste una contraseña, cámbiala desde otro dispositivo, también donde la repitas.</li>
+      <li>Si abriste el archivo, desconecta el equipo de la red y avisa a quien lleve la informática.</li>
+      <li>Guarda el correo. Hará falta si denuncias.</li>
+    </ol>
+    <a class="boton" href="https://www.incibe.es/linea-de-ayuda-en-ciberseguridad">Ver el 017, la ayuda de INCIBE</a>
+  </section>
+</main>
+<footer>
+  <p>Luz Norte, el correo y sus direcciones son inventados. Los dominios .example y las direcciones IP usadas están reservados para documentación.</p>
+  <p>¿Quieres leer una cabecera línea a línea? Está en <a href="https://pedri77.github.io/evolucion-malware/#cabecera">Anatomía de una cabecera</a>.</p>
+</footer>
+</body>
+</html>
